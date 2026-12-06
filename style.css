@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font:16px Arial,sans-serif;background:#f7f5ef;color:#20302a}
+header,main{width:90%;max-width:1000px;margin:auto}
+header,nav,.tools,.actions,form,article div{display:flex;gap:12px;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid #d6d8ca;padding:24px 0}
+header strong{font:bold 34px Georgia,serif;letter-spacing:-1.8px}header span{color:#ce552d}
+a{color:#234c3e;text-decoration:none}a:hover{text-decoration:underline}
+small{font-size:11px;font-weight:bold;letter-spacing:2px;color:#a34528}
+h1,h2{font:normal clamp(38px,5vw,60px) Georgia,serif;letter-spacing:-.045em;margin:10px 0 30px}
+section{padding:44px 0 22px}#dictionary{border-top:1px solid #d6d8ca}h2{font-size:38px;margin-bottom:16px}
+button,select,input,textarea{font:inherit;color:inherit;border:0}
+select,input{border-radius:10px;background:white;padding:13px;border:1px solid #d6d8ca;flex:1;min-width:0}
+button{cursor:pointer;background:#e8ece4;color:#244d40;border-radius:8px;padding:9px 14px;font-weight:bold;font-size:14px}
+button:hover{background:#d3dfd5}.primary{background:#1f5141;color:white;padding:15px 24px}.primary:hover{background:#14382c}
+#swap{font-size:22px;color:#a34528;background:transparent}.pages{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0 18px}
+article,#entry:not(:empty){padding:20px;border-radius:16px;background:white;border:1px solid #d6d8ca;min-width:0}
+article+article{background:#e8eee7}article+article button{background:#fff}
+textarea{background:transparent;font-size:23px;line-height:1.5;width:100%;min-height:122px;resize:vertical}
+p,footer{color:#52675f;font-size:14px;line-height:1.6}#notice{min-height:22px}
+#entry{margin-top:15px;overflow-wrap:anywhere}#entry b{font:28px Georgia,serif}#entry button{margin:5px}
+footer{margin:12px auto 50px}
+@media(max-width:620px){.pages{grid-template-columns:1fr}textarea{min-height:90px;font-size:19px}section{padding-top:30px}header strong{font-size:27px}nav{font-size:13px}button{padding:10px}.primary{padding:14px}.tools{gap:4px}article div{gap:6px}select{padding:12px 6px}}

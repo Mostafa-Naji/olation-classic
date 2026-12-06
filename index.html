@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olation · Translator & dictionary</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header><strong>Olation<span>.</span></strong><nav><a href="#translate">Translate</a><a href="#dictionary">Dictionary</a></nav></header>
+<main>
+<section id="translate">
+<small>01 / TRANSLATOR</small><h1>Find the right words.</h1>
+<div class="tools"><select aria-label="From" id="from"></select><button id="swap" aria-label="Swap languages">⇄</button><select aria-label="To" id="to"></select></div>
+<div class="pages">
+<article><textarea dir="auto" id="source" placeholder="Type a phrase…" aria-label="Original text" maxlength="500"></textarea>
+<div><button data-read="source">Listen</button><button data-copy="source">Copy</button><button id="clear">Clear</button></div></article>
+<article><textarea dir="auto" readonly id="target" placeholder="Translation" aria-label="Translation"></textarea>
+<div><button data-read="target">Listen</button><button data-copy="target">Copy</button></div></article>
+</div>
+<div class="actions"><button class="primary" id="go">Translate →</button><button id="example">Try a local example</button></div>
+<p role="status" id="notice"></p>
+</section>
+<section id="dictionary">
+<small>02 / ENGLISH DICTIONARY</small><h2>Look up a word.</h2>
+<form><input type="search" aria-label="English word" placeholder="Enter an English word" maxlength="64" required><button class="primary">Look up</button></form>
+<div id="entry" aria-live="polite"></div>
+</section>
+<footer>Online requests send your text to MyMemory or Free Dictionary API. Avoid private information. The local example works offline.</footer>
+</main></body></html>
